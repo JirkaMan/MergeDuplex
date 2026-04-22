@@ -1,0 +1,16 @@
+input/
+output/
+.claude/
+
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
